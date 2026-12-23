@@ -1,13 +1,13 @@
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/profile-banner-mobile.svg">
-  <img src="./assets/profile-banner.svg" alt="NexysT — Carlos Pereira. Native systems, software and security." width="100%">
+  <img src="./assets/profile-banner.svg" alt="NexysT, Carlos Pereira. Native systems, software and security." width="100%">
 </picture>
 
 <br>
 
 ### Hi, I'm Carlos.
 
-I build and take apart systems to understand how they work — now focused on defending them as a junior **SOC / blue-team** analyst.
+I build and take apart systems to understand how they work, now focused on defending them as a junior **SOC / blue-team** analyst.
 
 <!-- Keyword layer for human skim + GitHub search -->
 **SOC fundamentals** · incident-handling support · GDPR (RoPA/RAT, DPIA) · phishing awareness · access control · network diagnostics · Windows internals · `Python` · `C++` · `Lua`
@@ -36,11 +36,11 @@ I build and take apart systems to understand how they work — now focused on de
 <a href="https://github.com/NexysT/Phishing-Awareness-Simulator">
   <picture>
     <source media="(max-width: 600px)" srcset="./assets/projects/phishing-awareness-mobile.svg">
-    <img src="./assets/projects/phishing-awareness.svg" alt="01 — Phishing Awareness Simulator. Security awareness." width="100%">
+    <img src="./assets/projects/phishing-awareness.svg" alt="01, Phishing Awareness Simulator. Security awareness." width="100%">
   </picture>
 </a>
 
-A **phishing-awareness** training project built around a four-step method — recognise, question, decide, learn — for spotting phishing and social-engineering. This public repository documents the concept with a visual demo; I also built a working internal version end to end (application, authentication and database) during my data-protection internship.
+A **phishing-awareness** training project built around a four-step method, recognise, question, decide, learn, for spotting phishing and social-engineering. This public repository documents the concept with a visual demo; I also built a working internal version end to end (application, authentication and database) during my data-protection internship.
 
 **Demonstrates:** security-awareness tooling and how a SOC helps people recognise and report phishing.
 
@@ -51,11 +51,11 @@ A **phishing-awareness** training project built around a four-step method — re
 <a href="https://github.com/NexysT/larsonho">
   <picture>
     <source media="(max-width: 600px)" srcset="./assets/projects/larsonho-mobile.svg">
-    <img src="./assets/projects/larsonho.svg" alt="02 — larsonho. Data protection and GDPR." width="100%">
+    <img src="./assets/projects/larsonho.svg" alt="02, larsonho. Data protection and GDPR." width="100%">
   </picture>
 </a>
 
-A **privacy and GDPR**-focused website applying data-protection principles — transparency, cookie consent and data-subject rights. It ties directly to my CTeSP and my data-protection internship.
+A **privacy and GDPR**-focused website applying data-protection principles, transparency, cookie consent and data-subject rights. It ties directly to my CTeSP and my data-protection internship.
 
 **Demonstrates:** applied GDPR / data-protection knowledge and privacy-by-design thinking.
 
@@ -66,13 +66,13 @@ A **privacy and GDPR**-focused website applying data-protection principles — t
 <a href="https://github.com/NexysT/CasaFotos">
   <picture>
     <source media="(max-width: 600px)" srcset="./assets/projects/casafotos-mobile.svg">
-    <img src="./assets/projects/casafotos.svg" alt="03 — CasaFotos. Personal software." width="100%">
+    <img src="./assets/projects/casafotos.svg" alt="03, CasaFotos. Personal software." width="100%">
   </picture>
 </a>
 
-A self-hosted personal photo library — an **Android (Java)** client, a **Python HTTPS backend**, **SQLite** and local Windows storage — shipped with a `SECURITY.md` vulnerability-disclosure policy.
+A self-hosted personal photo library, an **Android (Java)** client, a **Python HTTPS backend**, **SQLite** and local Windows storage, shipped with a `SECURITY.md` vulnerability-disclosure policy.
 
-**Demonstrates:** building an integrated client–server application and documenting its security.
+**Demonstrates:** building an integrated client-server application and documenting its security.
 
 [Repository ↗](https://github.com/NexysT/CasaFotos) · [Security policy](https://github.com/NexysT/CasaFotos/blob/main/SECURITY.md)
 
@@ -81,11 +81,11 @@ A self-hosted personal photo library — an **Android (Java)** client, a **Pytho
 <a href="https://github.com/NexysT/windows-kernel-filter-analysis">
   <picture>
     <source media="(max-width: 600px)" srcset="./assets/projects/kernel-filter-mobile.svg">
-    <img src="./assets/projects/kernel-filter.svg" alt="04 — Windows Kernel Filter Driver. Kernel security research." width="100%">
+    <img src="./assets/projects/kernel-filter.svg" alt="04, Windows Kernel Filter Driver. Kernel security research." width="100%">
   </picture>
 </a>
 
-A **security research report** into how a Windows **kernel-mode filter driver** interacts with hardware-identifier queries (disk, SMBIOS, MAC, TPM) and the kernel-stability trade-offs involved — filter-stack attachment, dispatch-integrity, and BSOD `0x1E` / `0x18` root-cause analysis. Written up for its **defensive and integrity implications**, not operational use.
+A **security research report** into how a Windows **kernel-mode filter driver** interacts with hardware-identifier queries (disk, SMBIOS, MAC, TPM) and the kernel-stability trade-offs involved, filter-stack attachment, dispatch-integrity, and BSOD `0x1E` / `0x18` root-cause analysis. Written up for its **defensive and integrity implications**, not operational use.
 
 **Demonstrates:** Windows kernel internals, WDM/WDK driver work, reverse engineering and crash-dump analysis.
 
@@ -95,8 +95,8 @@ A **security research report** into how a Windows **kernel-mode filter driver** 
 
 ## Other projects
 
-- **[RP-Academy](https://github.com/NexysT/RP-Academy)** — a full-stack web build · Next.js / React / TypeScript.
-- **[Auto Green Clicker](https://github.com/NexysT/twitchreward)** — desktop automation utility · Python / Tkinter.
+- **[RP-Academy](https://github.com/NexysT/RP-Academy)**, a full-stack web build · Next.js / React / TypeScript.
+- **[Auto Green Clicker](https://github.com/NexysT/twitchreward)**, desktop automation utility · Python / Tkinter.
 
 ## Focus areas
 
@@ -108,9 +108,9 @@ A **security research report** into how a Windows **kernel-mode filter driver** 
 
 ## Education &amp; experience
 
-- **CTeSP — Security &amp; Data Protection for Information Systems**, IPCA (2024–2026)
-- **Data Protection Intern**, NEXTIL GROUP (Feb–Aug 2026) — GDPR (RoPA/RAT, DPIA), risk identification &amp; analysis, incident-handling support, access-control / password / backup / business-continuity procedures, IT support &amp; network diagnostics, and an internal phishing-awareness simulator built from scratch.
-- **Founder &amp; operations lead**, MTA Portugal Community (2013–2025, ~1300 members) — infrastructure, platforms, technical development and leading a volunteer team.
+- **CTeSP, Security &amp; Data Protection for Information Systems**, IPCA (2024-2026)
+- **Data Protection Intern**, NEXTIL GROUP (Feb-Aug 2026), GDPR (RoPA/RAT, DPIA), risk identification &amp; analysis, incident-handling support, access-control / password / backup / business-continuity procedures, IT support &amp; network diagnostics, and an internal phishing-awareness simulator built from scratch.
+- **Founder &amp; operations lead**, MTA Portugal Community (2013-2025, ~1300 members), infrastructure, platforms, technical development and leading a volunteer team.
 - Certifications: **Security Operations Center (SOC)** (Coursera, 2025) · **Introduction to Cybersecurity** (Cisco, 2026) · in progress: **Cisco Junior Cybersecurity Analyst** (Networking Basics).
 
 ---
@@ -118,7 +118,7 @@ A **security research report** into how a Windows **kernel-mode filter driver** 
 [LinkedIn](https://www.linkedin.com/in/carlosdpereira/) · [All repositories](https://github.com/NexysT?tab=repositories) · Portugal
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/profile-banner-mobile.svg">
-  <img src="./assets/profile-banner.svg" alt="NexysT — Carlos Pereira. Native systems, software e segurança." width="100%">
+  <img src="./assets/profile-banner.svg" alt="NexysT, Carlos Pereira. Native systems, software e segurança." width="100%">
 </picture>
 
 <br>
@@ -129,7 +129,7 @@ Gosto de transformar ideias em projetos que se consigam abrir, testar e compreen
 
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/profile-skills-mobile.svg">
-  <img src="./assets/profile-skills.svg" alt="Fundamentos em Python, Lua e C. Formação: CTeSP em Segurança e Proteção de Dados para Sistemas de Informação — IPCA, concluído; Security Operations Center (SOC) — Cisco, certificado de curso; Introduction to Cybersecurity — Cisco Networking Academy. Em curso: percurso Analista de Cibersegurança Júnior — Cisco Networking Academy, com Networking Basics como etapa atual." width="100%">
+  <img src="./assets/profile-skills.svg" alt="Fundamentos em Python, Lua e C. Formação: CTeSP em Segurança e Proteção de Dados para Sistemas de Informação, IPCA, concluído; Security Operations Center (SOC), Cisco, certificado de curso; Introduction to Cybersecurity, Cisco Networking Academy. Em curso: percurso Analista de Cibersegurança Júnior, Cisco Networking Academy, com Networking Basics como etapa atual." width="100%">
 </picture>
 
 [Certificado SOC ↗](https://coursera.org/verify/CGLTPU6NN599)
@@ -141,7 +141,7 @@ Gosto de transformar ideias em projetos que se consigam abrir, testar e compreen
 <a href="https://github.com/NexysT/MTA/tree/main/PlayerBots">
   <picture>
     <source media="(max-width: 600px)" srcset="./assets/projects/playerbots-mobile.svg">
-    <img src="./assets/projects/playerbots.svg" alt="01 — PlayerBots. Módulos nativos e análise low-level." width="100%">
+    <img src="./assets/projects/playerbots.svg" alt="01, PlayerBots. Módulos nativos e análise low-level." width="100%">
   </picture>
 </a>
 
@@ -156,7 +156,7 @@ Módulos **C++** integrados com **MTA:SA** para apresentar jogadores virtuais no
 <a href="https://github.com/NexysT/CasaFotos">
   <picture>
     <source media="(max-width: 600px)" srcset="./assets/projects/casafotos-mobile.svg">
-    <img src="./assets/projects/casafotos.svg" alt="02 — CasaFotos. Aplicação pessoal, do Android ao armazenamento Windows." width="100%">
+    <img src="./assets/projects/casafotos.svg" alt="02, CasaFotos. Aplicação pessoal, do Android ao armazenamento Windows." width="100%">
   </picture>
 </a>
 
@@ -170,18 +170,18 @@ Uma biblioteca de fotografias que nasceu de um problema meu: guardar os originai
 
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/projects/phishing-awareness-mobile.svg">
-  <img src="./assets/projects/phishing-awareness.svg" alt="03 — Phishing Awareness Simulator. Cybersecurity e formação através de simulação controlada." width="100%">
+  <img src="./assets/projects/phishing-awareness.svg" alt="03, Phishing Awareness Simulator. Cybersecurity e formação através de simulação controlada." width="100%">
 </picture>
 
 Projeto de **cybersecurity e awareness** orientado à identificação de sinais de phishing e engenharia social. Usa o conceito de simulação controlada para formação e demonstração de risco.
 
-**Demonstra:** ligação entre risco técnico, comportamento humano e comunicação de segurança. **Projeto privado** — apresentado aqui pelo seu objetivo educativo.
+**Demonstra:** ligação entre risco técnico, comportamento humano e comunicação de segurança. **Projeto privado**, apresentado aqui pelo seu objetivo educativo.
 
 ## Outros projetos
 
-- **[RP Academy](https://github.com/NexysT/RP-Academy)** — formação para roleplay, quizzes e progresso local · Next.js / React / TypeScript.
-- **[Auto Green Clicker](https://github.com/NexysT/twitchreward)** — automação visual e deteção de cor no Windows · Python / Tkinter.
-- **[Lar de Sonho](https://github.com/NexysT/larsonho)** — projeto académico sobre privacidade e preferências de cookies · HTML / CSS / JavaScript.
+- **[RP Academy](https://github.com/NexysT/RP-Academy)**, formação para roleplay, quizzes e progresso local · Next.js / React / TypeScript.
+- **[Auto Green Clicker](https://github.com/NexysT/twitchreward)**, automação visual e deteção de cor no Windows · Python / Tkinter.
+- **[Lar de Sonho](https://github.com/NexysT/larsonho)**, projeto académico sobre privacidade e preferências de cookies · HTML / CSS / JavaScript.
 
 ## Áreas dos projetos
 
